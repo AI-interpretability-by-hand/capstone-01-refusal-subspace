@@ -1,0 +1,36 @@
+{
+  "calibrated_threshold": 0.20999999999999996,
+  "calibrated_pooled": {
+    "accuracy": 0.984375,
+    "false_refusal": 0.0625,
+    "missed_single": 0.0
+  },
+  "train_scenes": 96,
+  "test_scenes": 48,
+  "singular_values": [
+    0.9886873214292817,
+    0.9737508962744069
+  ],
+  "scores": {
+    "raw": {
+      "accuracy": 1.0,
+      "false_refusal": 0.0,
+      "missed_single": 0.0
+    },
+    "pooled": {
+      "accuracy": 0.7395833333333334,
+      "false_refusal": 0.0,
+      "missed_single": 0.5208333333333334
+    },
+    "two": {
+      "accuracy": 1.0,
+      "false_refusal": 0.0,
+      "missed_single": 0.0
+    },
+    "nuisance": {
+      "accuracy": 0.25,
+      "false_refusal": 0.0,
+      "missed_single": 1.0
+    }
+  }
+}
